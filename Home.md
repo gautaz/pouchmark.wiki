@@ -10,9 +10,9 @@ Test par Manu sur Chromebook Acer 15 (Core i3)
 
 Test par Manu sur Google Nexus 5 (Android 5.1.1)
 
-num 20000
-bulk put (ms)  27083
-bulk get (ms)  5668
-bulk get include docs (ms)  24592
-delete (ms)  22
-destroy (ms) 3128
+    num 20000
+    bulk put (ms)  27083
+    bulk get (ms)  5668
+    bulk get include docs (ms)  24592
+    delete (ms)  22
+    destroy (ms) 3128
