@@ -2,7 +2,8 @@
 Test par Manu sur Chromebook Acer 15 (Core i3)
 
     num	20000
-    put (ms)	6884
-    bulk get (ms)	12600
-    delete (ms)	22
-    destroy (ms)	1863
+    bulk put (ms)	7191
+    bulk get (ms)	1683
+    bulk get include docs (ms)	11178
+    delete (ms)	18
+    destroy (ms)	2011
